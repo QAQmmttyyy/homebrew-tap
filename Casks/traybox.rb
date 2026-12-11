@@ -7,7 +7,7 @@ cask "traybox" do
   desc "Lightweight native macOS menu bar tray overflow manager without Screen Recording"
   homepage "https://github.com/QAQmmttyyy/TrayBox"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "TrayBox.app"
 
